@@ -80,18 +80,6 @@ Cloud Deployment         ████░░░░░░░░░░░░
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Taariq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TaariqA&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TaariqA&layout=compact&theme=tokyonight)
-
-</div>
-
----
-
 ## 🎯Upcoming Goals
 
 - ✅ Complete DailyNote backend
