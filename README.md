@@ -1,4 +1,4 @@
-<h1 align="center">Howdy! I'm Taariq 🤠</h1>
+<h1 align="center">Hi There! I'm Taariq 💫</h1>
 
 <p align="center">
   Recent Computer Science graduate focused on backend development.
